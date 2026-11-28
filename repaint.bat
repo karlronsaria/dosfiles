@@ -62,6 +62,7 @@ goto :setcmd
 set "wallCmd=$null = %walls%"
 set "wallCmd=%wallCmd% _bar_ Get-Random"
 set "wallCmd=%wallCmd% _bar_ foreach { if ($_.PsIsContainer) { dir $_ _bar_ Get-Random } else { $_ } }"
+set "wallCmd=%wallCmd% _bar_ where { $_.Extension -in @('.png', '.jpg', '.jpeg', '.webp', '.avif') }"
 set "wallCmd=%wallCmd% _bar_ foreach { $_.FullName }"
 set "wallCmd=%wallCmd% _bar_ Set-Wallpaper"
 

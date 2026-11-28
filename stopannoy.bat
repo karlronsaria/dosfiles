@@ -7,6 +7,9 @@ set "command=%command%, 'steam'"
 set "command=%command%, 'steamservice'"
 set "command=%command%, 'steamhelper'"
 
+:: (karlr 2026-10-14)
+set "command=%command%, 'itch'"
+
 :: (karlr 2026-03-04)
 set "command=%command%, 'Overwolf'"
 set "command=%command%, 'OverwolfBrowser'"

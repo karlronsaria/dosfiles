@@ -1,6 +1,40 @@
 {
     "Packages": [
         {
+            "Id": "ShadowWhisperer/Remove-MS-Edge",
+            "Type": "Script Suite",
+            "Description": "Install Edge, install all Windows updates, then remove Edge.",
+            "Link": {
+                "Url": [
+                    "https://github.com/ShadowWhisperer/Remove-MS-Edge"
+                ],
+                "Retrieved": "2026-11-28"
+            }
+        },
+        {
+            "Id": "XPPen/star-g430s",
+            "Type": "Application",
+            "Description": "Driver, setup, and settings for the XP Pen Star G430S",
+            "Link": {
+                "Url": [
+                    "https://www.xp-pen.com/download/star-g430s.html"
+                ],
+                "Retrieved": "2026-11-06"
+            }
+        },
+        {
+            "Id": "PakeMPC/kdenlive-camerashake",
+            "Type": "Library",
+            "Description": "Camera Shake Ultimate for Kdenlive: Kdenlive Native C++ Frei0r plugin that brings professional, highly customizable camera shake effects to Kdenlive and other MLT-based video editors.",
+            "Link": {
+                "Url": [
+                    "https://github.com/PakeMPC/kdenlive-camerashake",
+                    "https://store.kde.org/p/2353395"
+                ],
+                "Retrieved": "2026-10-05"
+            }
+        },
+        {
             "Id": "Autodesk Fusion",
             "Type": "Application",
             "Link": {
